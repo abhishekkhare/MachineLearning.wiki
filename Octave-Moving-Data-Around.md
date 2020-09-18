@@ -46,3 +46,50 @@ ans =  3
 >>
 
 **Load data from File System**
+- cd 'Data Science/Machine_Learning_Stanford_University/Course/Week2/
+- cd 'Data Science/Machine_Learning_Stanford_University/Course/Week2/'
+- pwd
+- clear
+- load featurex.dat 
+- load('featurex.dat') 
+- who
+- featurex
+- size(featurex)
+- load('priceY.dat')
+- who
+- pricey
+- priceY
+- size(priceY)
+- whos
+- clear featurex
+- whos
+- v = priceY(1:10)
+- whos
+- v
+- save hello.mat v;
+- clear
+- load hello.mat
+- v
+- save hello.txt v ascii;
+- save hello.txt v -ascii;
+- a =[1 2;3 4;5 6]
+- a(3,2)
+- a(2:)
+- a(2,:)
+- a(:,2)
+- A([1,3],:)
+- a([1,3],:)
+- a
+- % everything from 1st and 3rd row and all columns
+- A(:,2) = [11;12;13]
+- a(:,2) = [11;12;13]
+- a = [a,[100;101;102]]
+- size(a)
+- a(:)
+- a = [1 2;3 4;5 6]
+- b = [11 12;13 14;15 16]
+- c = [a b]
+   99 c = [a;b]
+  100 c = [a,b]
+
+
