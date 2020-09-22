@@ -1,61 +1,54 @@
--  12 A = [1 2; 3 4;5 6]
-   13 B = [11 12; 13 14;15 16]
-   14 C = [1 1; 2 2]
-   15 A*C
-   16 A .* B
-   17 A .^ 2
-   18 v = [1; 2; 3]
-   19 1 ./ v
-   20 1 ./ A
-   21 log(v)
-   22 exp(v)
-   23 abs(v)
-   24 abs([-1; -3; 2])
-   25 -v
-   26 -1 * v
-   27 v + ones(length(v),1)
-   28 v + ones(3,2)
-   29 ones(3,1)
-   30 v +1
-   31 A
-   32 A'
-   33 a = [1 15 2 0.5]
-   34 val = max(a)
-   35 [val,ind] = max(a)
-   36 max(A)
-   37 a
-   38 a < 3
-   39 find(a<3)
-   40 A = magic(3)
-   41 [r,c] = find(A >=7)
-   42 A(2,3)
-   43 sum(a)
-   44 prod(a)
-   45 floor(a)
-   46 ceil(a)
-   47 rand(3)
-   48 max(rand(3),rand(3))
-   49 A
-   50 max(A,[],1)
-   51 max(A,[],2)
-   52 max(A)
-   53 max(max(A))
-   54 max((A(:))
-   55 )
-   56 max((A(:)))
-   57 A = magic(9)
-   58 sum(A,1)
-   59 sum(A,2)
-   60 eye(9)
-   61 A .* eye(9)
-   62 sum(sum(A.*eye(p)))
-   63 sum(sum(A.*eye(9)))
-   64 sum(sum(A.*fleye(9)))
-   65 flipup(eye(9))
-   66 flipud(eye(9))
-   67 sum(sum(A.*flipud(eye(9))))
-   68 history
-   69 A = magic(3)
-   70 pinv(A)
-   71 1 ./ A
-   72 pinv(A) * A
+- A = [1 2; 3 4;5 6]
+- B = [11 12; 13 14;15 16]
+- C = [1 1; 2 2]
+- A*C
+- A .* B
+- A .^ 2
+- v = [1; 2; 3]
+- 1 ./ v
+- 1 ./ A
+- log(v)
+- exp(v)
+- abs(v)
+- abs([-1; -3; 2])
+- -v
+- -1 * v
+- v + ones(length(v),1)
+- v + ones(3,2)
+- ones(3,1)
+- v +1
+- A
+- A'
+- a = [1 15 2 0.5]
+- val = max(a)
+- [val,ind] = max(a)
+- max(A)
+- a
+- a < 3
+- find(a<3)
+- A = magic(3)
+- [r,c] = find(A >=7)
+- A(2,3)
+- sum(a)
+- prod(a)
+- floor(a)
+- ceil(a)
+- rand(3)
+- max(rand(3),rand(3))
+- A
+- max(A,[],1)
+- max(A,[],2)
+- max(A)
+- max(max(A))
+- max((A(:)))
+- A = magic(9)
+- sum(A,1)
+- sum(A,2)
+- eye(9)
+- A .* eye(9)
+- sum(sum(A.*eye(9)))
+- flipud(eye(9))
+- sum(sum(A.*flipud(eye(9))))
+- A = magic(3)
+- pinv(A)
+- pinv(A) * A
